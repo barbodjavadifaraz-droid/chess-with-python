@@ -1,1 +1,0 @@
-"""Educational chess package."""
